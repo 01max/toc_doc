@@ -19,5 +19,5 @@ end
 group :test do
   gem 'coveralls_reborn', require: false
   gem 'simplecov', require: false
-  gem 'webmock', '~> 3.34'
+  gem 'webmock', '~> 4.0'
 end
